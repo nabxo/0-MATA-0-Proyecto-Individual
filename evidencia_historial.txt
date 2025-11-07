@@ -1,0 +1,16 @@
+EVIDENCIA HISTORIAL — Proyecto: 0 mata 0
+
+Creación del proyecto en React.
+Este juegito es un juego classico para todo el mundo, muchos lo conocen como 0 mata 0, es muy comun en momentos de aburrimiento como en clases y cosas así.
+El juego consta de :
+  * Tablero 3x3 funcional.
+  * Turnos alternados con useState.
+  * Detección de ganador o empate.
+  * Botón Reiniciar.
+  * Guardado en localStorage.
+  * Estilos con colores inspirados en la flor de cayena y bandera RD.
+  * Mensajes personalizados dominicanos.
+
+Aprendí totalmente un nuevo sistema que es React, nunca habia utilizado nada parecido y para mi lo más dificil fue aprender algo nuevo.
+
+Autor: Nabila Maria Cabrera Castillo

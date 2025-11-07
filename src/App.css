@@ -1,0 +1,14 @@
+.app-root{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;padding:24px;background-image:radial-gradient(circle at 10% 10%,rgba(214,40,40,0.05),transparent 20%);} 
+.app-header{text-align:center;margin-bottom:18px}
+.app-header h1{margin:0;font-size:28px;color:#d62828}
+.app-header .sub{margin:6px 0;color:#2e8b57}
+
+.board{display:flex;flex-direction:column;gap:8px;padding:12px;background:#fff;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.08)}
+.board-row{display:flex;gap:8px}
+.square{width:84px;height:84px;border-radius:10px;border:2px solid #d62828;font-size:36px;font-weight:700;display:flex;align-items:center;justify-content:center;cursor:pointer;background:#fff;color:#2e8b57}
+.square.highlight{background:#f9eaea;}
+
+.status{padding:12px;border-radius:8px;background:#fff3f3;border:1px solid #ffd7d7;color:#2e8b57}
+.btn-restart{padding:8px 12px;border-radius:8px;border:none;cursor:pointer;background:#d62828;color:white;font-weight:700}
+.app-footer{margin-top:22px;color:#2e8b57;font-size:14px}
+.app-root::before{content:'';position:fixed;left:0;top:0;width:100%;height:6px;background:linear-gradient(90deg,#2e8b57 0 50%, #d62828 50% 100%);}
